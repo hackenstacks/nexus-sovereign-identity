@@ -1,0 +1,4 @@
+.fslckout
+*.bak
+__pycache__/
+*.pyc
