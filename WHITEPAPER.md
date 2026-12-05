@@ -1,6 +1,9 @@
 # NeXuS Sovereign Identity & Publication Stack
 ## White Paper v0.1 — Draft 2026-12-04
-### Author: Anon (hackenstacks) | NeXuS Project
+
+**Created by the NeXuS Team**
+Designed by HackenStacks | Coded by Claude (Lead Dev)
+Contact: hackenstacks@protonmail.com
 
 ---
 
